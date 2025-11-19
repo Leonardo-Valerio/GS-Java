@@ -58,7 +58,7 @@ A aplicação está organizada nos seguintes módulos:
 2.  **Clone o repositório:**
 
     ```bash
-    git clone [URL_DO_SEU_REPOSITORIO]
+    git clone [https://github.com/Leonardo-Valerio/GS-Java.git](https://github.com/Leonardo-Valerio/GS-Java.git)]
     cd globalsolutionjava
     ```
 
